@@ -1,1 +1,2 @@
-Welcome to the update_history1 wiki!
+## まず最初に
+- '作業確認用’のページを見てから作業をする
